@@ -9,9 +9,9 @@ import (
 	"vendel/middleware"
 	"vendel/services"
 
-	"github.com/pocketbase/dbx"
-	"github.com/pocketbase/pocketbase/apis"
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/dbx"
+	"ganigeorgiev.com/pocketbase/pocketbase/apis"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 var e164Regex = regexp.MustCompile(`^\+[1-9]\d{1,14}$`)

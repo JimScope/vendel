@@ -4,8 +4,8 @@ import (
 	"strings"
 	"vendel/services"
 
-	"github.com/pocketbase/pocketbase/core"
-	m "github.com/pocketbase/pocketbase/migrations"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
+	m "ganigeorgiev.com/pocketbase/pocketbase/migrations"
 )
 
 // Hash existing plaintext API keys (sms_devices.api_key and api_keys.key)

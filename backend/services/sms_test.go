@@ -3,7 +3,7 @@ package services
 import (
 	"testing"
 
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 func makeContact(name, phone string) *core.Record {

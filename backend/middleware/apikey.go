@@ -6,9 +6,9 @@ import (
 	"time"
 	"vendel/services"
 
-	"github.com/pocketbase/pocketbase/core"
-	"github.com/pocketbase/pocketbase/tools/routine"
-	"github.com/pocketbase/pocketbase/tools/types"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/tools/routine"
+	"ganigeorgiev.com/pocketbase/pocketbase/tools/types"
 )
 
 // lookupByAPIKey finds a record by the hash of the presented key, delegating to

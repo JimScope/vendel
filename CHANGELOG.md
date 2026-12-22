@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **GSM-7 bodies for Android devices**: accents outside the GSM alphabet are folded (á → a; ñ, é, ü kept) so the single-part Android agent can send bodies up to 160 characters.
 - **SMS retries every 5 minutes** (was 15). A message an agent claimed but never reported becomes stale after 10 minutes (`SMSSendingStaleAfter`), so with a 15-minute cron it could wait almost 25 minutes before being re-queued; it now waits at most about 15. Failed messages also use their 3 retries sooner.
 
+### Dependencies
+- **PocketBase 0.40.5 → 0.43.3**, from its new home (`ganigeorgiev.com/pocketbase/pocketbase`; the GitHub repository is archived). It includes a security fix in file handling. A browser with an expired session keeps being treated as a visitor, and the OAuth2 window still closes on its own.
+- Go 1.27.5, Firebase Admin 4.23, AWS SDK 1.51 and Google API client 0.319.
+- Frontend: i18next 27, react-i18next 18, @hookform/resolvers 7, the PocketBase SDK 0.29 and every other package at its latest version.
+- Alpine 3.25 in the Docker image and Litestream 0.5.21.
+
 ## [0.4.1] - 2026-05-13
 
 ### Fixed

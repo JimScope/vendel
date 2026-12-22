@@ -7,8 +7,8 @@ import (
 
 	"vendel/services"
 
-	"github.com/pocketbase/dbx"
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/dbx"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 // setQuotaLimit points the user's quota at a plan with the given monthly SMS

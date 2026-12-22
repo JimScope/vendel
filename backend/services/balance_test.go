@@ -5,8 +5,8 @@ import (
 
 	"vendel/services"
 
-	"github.com/pocketbase/dbx"
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/dbx"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 // TestProcessPaymentCreditIdempotency verifies that redelivering the same

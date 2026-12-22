@@ -3,7 +3,7 @@ package handlers
 import (
 	"testing"
 
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 func TestBuildSendResponse(t *testing.T) {

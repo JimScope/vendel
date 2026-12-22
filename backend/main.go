@@ -15,11 +15,11 @@ import (
 
 	_ "vendel/migrations"
 
+	"ganigeorgiev.com/pocketbase/pocketbase"
+	"ganigeorgiev.com/pocketbase/pocketbase/apis"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/plugins/migratecmd"
 	"github.com/joho/godotenv"
-	"github.com/pocketbase/pocketbase"
-	"github.com/pocketbase/pocketbase/apis"
-	"github.com/pocketbase/pocketbase/core"
-	"github.com/pocketbase/pocketbase/plugins/migratecmd"
 )
 
 // version is set at build time via -ldflags "-X main.version=..."
@@ -48,6 +48,10 @@ func main() {
 		configureAuthSecurity(se.App)
 		configureRateLimits(se.App)
 		configureCORS(se)
+
+		// A browser whose session expired still sends its old token: treat it as a visitor, so it can sign in again,
+		// instead of PocketBase's 401 on every request. Routes that need a user still answer 401.
+		se.Router.Unbind(apis.DefaultRejectUnknownTokenMiddlewareId)
 
 		if os.Getenv("WEBHOOK_ENCRYPTION_KEY") == "" {
 			return fmt.Errorf("WEBHOOK_ENCRYPTION_KEY environment variable is required")

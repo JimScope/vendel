@@ -169,11 +169,7 @@ export interface UserQuota extends BaseRecord {
 }
 
 export type SubscriptionStatus =
-  | "pending"
-  | "active"
-  | "past_due"
-  | "canceled"
-  | "expired"
+  "pending" | "active" | "past_due" | "canceled" | "expired"
 
 export type BillingCycle = "monthly" | "yearly"
 export type PaymentMethod = "invoice" | "authorized" | "balance"

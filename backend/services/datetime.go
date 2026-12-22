@@ -3,7 +3,7 @@ package services
 import (
 	"time"
 
-	"github.com/pocketbase/pocketbase/tools/types"
+	"ganigeorgiev.com/pocketbase/pocketbase/tools/types"
 )
 
 // PocketBase stores DateField values as "2006-01-02 15:04:05.000Z" (space

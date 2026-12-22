@@ -3,8 +3,8 @@ package handlers
 import (
 	"vendel/services"
 
-	"github.com/pocketbase/pocketbase/apis"
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/apis"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 // handleServiceError maps known service error types to appropriate HTTP responses.

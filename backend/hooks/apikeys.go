@@ -4,8 +4,8 @@ import (
 	"time"
 	"vendel/services"
 
-	"github.com/pocketbase/pocketbase"
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 // RegisterApiKeyHooks generates a secure key and sets a default 1-year

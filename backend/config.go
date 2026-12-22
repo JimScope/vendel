@@ -9,8 +9,8 @@ import (
 	"vendel/services"
 	"vendel/templates"
 
-	"github.com/pocketbase/pocketbase/apis"
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/apis"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 // configureOAuth registers OAuth2 providers on the users collection from env vars.

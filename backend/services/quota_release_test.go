@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 
 	"vendel/services"
 	"vendel/services/smsprovider"

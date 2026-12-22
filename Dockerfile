@@ -22,7 +22,7 @@ COPY --from=frontend-builder /app/frontend/dist ./ui/dist/
 RUN CGO_ENABLED=0 GOOS=linux go build -o /app/vendel -ldflags="-s -w -X main.version=docker" .
 
 # Stage 3: Runtime
-FROM alpine:3.22
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates
 WORKDIR /app
 

@@ -8,8 +8,8 @@ import (
 	"vendel/services"
 	"vendel/services/payment"
 
-	"github.com/pocketbase/pocketbase/apis"
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/apis"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 // RegisterWebhookRoutes registers payment provider webhook endpoints.

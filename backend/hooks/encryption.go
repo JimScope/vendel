@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"vendel/services"
 
-	"github.com/pocketbase/pocketbase"
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 // RegisterEncryptionHooks encrypts the body field on save and decrypts

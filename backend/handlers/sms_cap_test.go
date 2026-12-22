@@ -7,7 +7,7 @@ import (
 
 	"vendel/services"
 
-	"github.com/pocketbase/pocketbase/core"
+	"ganigeorgiev.com/pocketbase/pocketbase/core"
 )
 
 // TestResolveRecipientsCapDirect verifies the recipient cap (REL-3) rejects a
